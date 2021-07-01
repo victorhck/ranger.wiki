@@ -1,6 +1,6 @@
 Contenido 
 =========
-* [Introducción](#introducción-)
+* [Introducción](#Introducción-)
 * [Interfaz de usuario](#interfaz-de-usuario-)
 * [Navegación básica](#navegación-básica-)
 * [Atajos de teclado y sugerencias](#atajos-de-teclado-y-sugerencias-)
